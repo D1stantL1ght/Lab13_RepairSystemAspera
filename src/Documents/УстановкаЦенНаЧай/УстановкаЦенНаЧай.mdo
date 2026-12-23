@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Document xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7d18300f-cf64-4bb3-8e84-e4b2e40d2c56">
+  <producedTypes>
+    <objectType typeId="8d2774ab-c7a7-43af-a43a-8f5e78611ab0" valueTypeId="fec9363d-c880-4e57-b02d-3245313ed712"/>
+    <refType typeId="e56e48c4-4603-432a-b29d-066f6ff1750f" valueTypeId="8736821d-a5a8-4cb8-9c9c-df300d9008a6"/>
+    <selectionType typeId="36035c84-71ad-4e72-874c-dc7886b8b656" valueTypeId="d9ab9dd4-c677-4942-a3f1-4473a8814a0a"/>
+    <listType typeId="2b8c2807-ea57-446d-b169-3d903ec958df" valueTypeId="81875c20-4e3a-4f8b-bf26-01550f3e3aa6"/>
+    <managerType typeId="91bdaa29-ab5a-4c57-a059-87b28a939066" valueTypeId="a193434c-4883-41fe-a7ca-b9fa63c3e9f5"/>
+  </producedTypes>
+  <name>УстановкаЦенНаЧай</name>
+  <synonym>
+    <key>ru</key>
+    <value>Установка цен на чай</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Document.УстановкаЦенНаЧай.StandardAttribute.Number</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <numberType>String</numberType>
+  <numberLength>9</numberLength>
+  <numberAllowedLength>Variable</numberAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <postInPrivilegedMode>true</postInPrivilegedMode>
+  <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+</mdclass:Document>
