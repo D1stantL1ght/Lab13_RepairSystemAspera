@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="27a251dc-b747-4655-af3f-87360117d08a">
+  <producedTypes>
+    <objectType typeId="a3ce1bb1-85bc-4956-af28-d37582a94c50" valueTypeId="3f376483-27d7-43ec-8a68-d62e3af402ca"/>
+    <refType typeId="c108ef2e-8308-4c4b-9d45-71484fc12bda" valueTypeId="24727f26-5daf-49f1-badb-4d4bb14964d7"/>
+    <selectionType typeId="ec3cc0c9-f11b-400d-960e-432367e95584" valueTypeId="f0b5a691-25d8-47b0-8c2a-d10f8cde256e"/>
+    <listType typeId="98d13ebe-2ed9-4d9d-89c5-bab0645cb4f2" valueTypeId="d85d4c35-3546-4f4e-89e9-674083d5f01b"/>
+    <managerType typeId="3e99d49a-ce16-4da9-889e-a66d8fe5528f" valueTypeId="5edd9c62-9ce1-4af8-84bf-2a3ab87c211a"/>
+  </producedTypes>
+  <name>Чай</name>
+  <synonym>
+    <key>ru</key>
+    <value>Чай</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <inputByString>Catalog.Чай.StandardAttribute.Code</inputByString>
+  <inputByString>Catalog.Чай.StandardAttribute.Description</inputByString>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <fullTextSearch>Use</fullTextSearch>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <attributes uuid="0b6e849f-22f0-446f-a22c-8bc4dcffe7b1">
+    <name>Габа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Габа</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="1d0cd6e5-e646-49cd-a7ae-2f7dd2d90acf">
+    <name>БелыйЧай</name>
+    <synonym>
+      <key>ru</key>
+      <value>Белый чай</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+</mdclass:Catalog>
