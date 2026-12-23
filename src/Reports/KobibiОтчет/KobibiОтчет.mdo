@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Report xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="97dc5c93-430c-42be-9e03-2d1b82defa2d">
+  <producedTypes>
+    <objectType typeId="f5c08e19-5f58-4f1a-b81b-6f3aaa7ee120" valueTypeId="dd9ad531-6ae7-489f-a1de-e2a239f5e01d"/>
+    <managerType typeId="03b1fa52-84d2-4dfe-a90f-80903fbfee8e" valueTypeId="fc4bee8d-7b95-4320-b8a4-8f192738f613"/>
+  </producedTypes>
+  <name>KobibiОтчет</name>
+  <synonym>
+    <key>ru</key>
+    <value>Kobibi отчет</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+</mdclass:Report>

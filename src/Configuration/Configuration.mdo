@@ -40,4 +40,5 @@
     <languageCode>ru</languageCode>
   </languages>
   <catalogs>Catalog.Чай</catalogs>
+  <reports>Report.KobibiОтчет</reports>
 </mdclass:Configuration>
