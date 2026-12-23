@@ -30,11 +30,11 @@
   <defaultPresentation>AsDescription</defaultPresentation>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
-  <attributes uuid="0b6e849f-22f0-446f-a22c-8bc4dcffe7b1">
-    <name>Габа</name>
+  <attributes uuid="271e7eb2-9b50-452c-b910-5cd44de72a26">
+    <name>Грамовка</name>
     <synonym>
       <key>ru</key>
-      <value>Габа</value>
+      <value>Грамовка</value>
     </synonym>
     <type>
       <types>Number</types>
@@ -49,11 +49,11 @@
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
-  <attributes uuid="1d0cd6e5-e646-49cd-a7ae-2f7dd2d90acf">
-    <name>БелыйЧай</name>
+  <attributes uuid="c5129017-6dee-48bd-b950-f914d5442e0a">
+    <name>Цена</name>
     <synonym>
       <key>ru</key>
-      <value>Белый чай</value>
+      <value>Цена</value>
     </synonym>
     <type>
       <types>Number</types>
@@ -65,6 +65,24 @@
     <minValue xsi:type="core:UndefinedValue"/>
     <maxValue xsi:type="core:UndefinedValue"/>
     <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="17835ba8-01b0-44f7-8ed7-ef241431adca">
+    <name>Регион</name>
+    <synonym>
+      <key>ru</key>
+      <value>Регион</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:StringValue"/>
     <fullTextSearch>Use</fullTextSearch>
     <dataHistory>Use</dataHistory>
   </attributes>
