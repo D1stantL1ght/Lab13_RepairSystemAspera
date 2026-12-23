@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<mdclass:Document xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7d18300f-cf64-4bb3-8e84-e4b2e40d2c56">
+<mdclass:Document xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="7d18300f-cf64-4bb3-8e84-e4b2e40d2c56">
   <producedTypes>
     <objectType typeId="8d2774ab-c7a7-43af-a43a-8f5e78611ab0" valueTypeId="fec9363d-c880-4e57-b02d-3245313ed712"/>
     <refType typeId="e56e48c4-4603-432a-b29d-066f6ff1750f" valueTypeId="8736821d-a5a8-4cb8-9c9c-df300d9008a6"/>
@@ -25,4 +25,82 @@
   <autonumbering>true</autonumbering>
   <postInPrivilegedMode>true</postInPrivilegedMode>
   <unpostInPrivilegedMode>true</unpostInPrivilegedMode>
+  <tabularSections uuid="3b0df78a-a704-4fec-87d4-53b9e054a0b3">
+    <producedTypes>
+      <objectType typeId="b8c40a7f-d148-4a9a-80ea-d4ab21206626" valueTypeId="21b6a1ad-0b88-4b21-ac93-eeb24359955f"/>
+      <rowType typeId="c9feeb81-9a9d-4941-ab41-0dad3670876f" valueTypeId="4fa476d2-99fb-4478-a7d9-d28f29b91649"/>
+    </producedTypes>
+    <name>Товары</name>
+    <synonym>
+      <key>ru</key>
+      <value>Товары</value>
+    </synonym>
+    <attributes uuid="dcd8f8f4-ab82-4c84-8360-32e2a0b33be3">
+      <name>Чай</name>
+      <synonym>
+        <key>ru</key>
+        <value>Чай</value>
+      </synonym>
+      <type>
+        <types>CatalogRef.Чай</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="1e1ca616-bf0c-4abd-ba08-e54b6ebca144">
+      <name>Граммовка</name>
+      <synonym>
+        <key>ru</key>
+        <value>Граммовка</value>
+      </synonym>
+      <type>
+        <types>Number</types>
+        <numberQualifiers>
+          <precision>10</precision>
+          <scale>2</scale>
+        </numberQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="a50e1175-de4f-4b10-b58b-00502981f158">
+      <name>Регион</name>
+      <synonym>
+        <key>ru</key>
+        <value>Регион</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>200</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="8b47aee9-ee85-4bef-87ad-3ed978aad607">
+      <name>Цена</name>
+      <synonym>
+        <key>ru</key>
+        <value>Цена</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>10</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <lineNumberLength>9</lineNumberLength>
+  </tabularSections>
 </mdclass:Document>
