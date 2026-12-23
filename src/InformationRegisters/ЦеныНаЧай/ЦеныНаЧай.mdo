@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:InformationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="3457403f-8851-4eb9-9baa-df3b9d9d6dd3">
+  <producedTypes>
+    <selectionType typeId="6283856e-431d-4ac1-8ddf-fa9b0b2ac704" valueTypeId="1bbba658-b7d0-48ca-8e35-5deec2cb152e"/>
+    <listType typeId="09be4c7b-ffa2-4ea1-9b39-f49fda5236eb" valueTypeId="1e5d15df-c04f-4ec5-96d4-d8e5cef78fe3"/>
+    <managerType typeId="bb0cec6e-37fa-40a1-8ff1-037e4e04ff0e" valueTypeId="e75e93c2-4500-4c1f-a40d-eacb1de76465"/>
+    <recordSetType typeId="7009d469-45f4-4fa6-bbe8-d46ed394da13" valueTypeId="3032cdce-5dfb-46c5-997f-7365c1d30ae6"/>
+    <recordKeyType typeId="a8b318bb-5732-4476-af61-e4b12c63194f" valueTypeId="d0855b7a-00e9-4e1c-a4ed-18be889fc124"/>
+    <recordType typeId="4099cfb1-0c97-47a3-ba7e-fe171b0dd218" valueTypeId="4dff7838-fb02-4f84-a10d-e98fe9bd1a29"/>
+    <recordManagerType typeId="9d2b2e1b-4d38-4ad5-a94c-2cf6afb9a4ec" valueTypeId="166888cc-7b88-410d-b376-a91029a770a8"/>
+  </producedTypes>
+  <name>ЦеныНаЧай</name>
+  <synonym>
+    <key>ru</key>
+    <value>Цены на чай</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <editType>InDialog</editType>
+  <informationRegisterPeriodicity>RecorderPosition</informationRegisterPeriodicity>
+  <writeMode>RecorderSubordinate</writeMode>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <resources uuid="07432e23-bf29-415d-a6a9-ce0dbce4cbc8">
+    <name>Цена</name>
+    <synonym>
+      <key>ru</key>
+      <value>Цена</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </resources>
+  <attributes uuid="b4fe342c-1663-4fd3-ace9-9d5cdaa08346">
+    <name>Граммовка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Граммовка</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>10</precision>
+        <scale>2</scale>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <dimensions uuid="574fa369-4005-424f-8154-d9117e5d0687">
+    <name>Чай</name>
+    <synonym>
+      <key>ru</key>
+      <value>Чай</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+  <dimensions uuid="16be8407-fe73-4dcf-b16d-1c6112eafd31">
+    <name>Регион</name>
+    <synonym>
+      <key>ru</key>
+      <value>Регион</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>10</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+    <fillValue xsi:type="core:StringValue"/>
+    <mainFilter>true</mainFilter>
+  </dimensions>
+</mdclass:InformationRegister>
