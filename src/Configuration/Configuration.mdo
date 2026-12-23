@@ -40,4 +40,5 @@
     <languageCode>ru</languageCode>
   </languages>
   <catalogs>Catalog.Чай</catalogs>
+  <informationRegisters>InformationRegister.ЦеныНаЧай</informationRegisters>
 </mdclass:Configuration>
