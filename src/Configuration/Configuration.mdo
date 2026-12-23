@@ -40,5 +40,7 @@
     <languageCode>ru</languageCode>
   </languages>
   <catalogs>Catalog.Чай</catalogs>
+  <documents>Document.УстановкаЦенНаЧай</documents>
+  <informationRegisters>InformationRegister.ЦеныНаЧай</informationRegisters>
   <reports>Report.KobibiОтчет</reports>
 </mdclass:Configuration>
